@@ -1,0 +1,87 @@
+{
+  "data": {
+    "id": "pegwx50rhuo64GmuL",
+    "actId": "61RPP7dywgiy0JPD0",
+    "userId": "HphbipALOpoEKCRZX",
+    "startedAt": "2026-04-16T06:53:59.244Z",
+    "finishedAt": "2026-04-16T06:54:01.812Z",
+    "status": "SUCCEEDED",
+    "statusMessage": "\n\nYour run has finished.\nPlease subscribe to a paid plan on Apify for the best experience.\nLink: https://apify.com/pricing?fpr=yhdrb\n",
+    "isStatusMessageTerminal": null,
+    "meta": {
+      "origin": "API",
+      "userAgent": "curl/8.5.0"
+    },
+    "stats": {
+      "inputBodyLen": 163,
+      "migrationCount": 0,
+      "rebootCount": 0,
+      "restartCount": 0,
+      "durationMillis": 2422,
+      "resurrectCount": 0,
+      "runTimeSecs": 2.422,
+      "metamorph": 0,
+      "computeUnits": 0.00016819444444444445,
+      "memAvgBytes": 32873576.897560976,
+      "memMaxBytes": 77905920,
+      "memCurrentBytes": 0,
+      "cpuAvgUsage": -1.1597256502836932,
+      "cpuMaxUsage": 118.87187915407856,
+      "cpuCurrentUsage": 0,
+      "netRxBytes": 6078,
+      "netTxBytes": 2362
+    },
+    "options": {
+      "build": "latest",
+      "timeoutSecs": 0,
+      "memoryMbytes": 256,
+      "maxTotalChargeUsd": 3.147186,
+      "maxItems": 78,
+      "diskMbytes": 512
+    },
+    "buildId": "tzkWiw9yBJBf7eXLY",
+    "exitCode": 0,
+    "defaultKeyValueStoreId": "",
+    "defaultDatasetId": "97Rw5yUVsADPWnmuM",
+    "defaultRequestQueueId": "YrwsVYx887qOgfcAY",
+    "storageIds": {
+      "keyValueStores": "",
+      "datasets": {
+        "default": "97Rw5yUVsADPWnmuM"
+      },
+      "requestQueues": {
+        "default": "YrwsVYx887qOgfcAY"
+      }
+    },
+    "pricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "createdAt": "2026-02-16T15:05:29.273Z",
+      "startedAt": "2026-02-16T15:05:29.273Z",
+      "apifyMarginPercentage": 0.2,
+      "isPriceChangeNotificationSuppressed": true,
+      "reasonForChange": "Migration from Pay Per Result to Pay Per Event with apify-default-dataset-item event",
+      "forceContainsSignificantPriceChange": false,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-default-dataset-item": {
+            "eventTitle": "tweet",
+            "eventDescription": "Single tweet in the default dataset.",
+            "isPrimaryEvent": true,
+            "eventPriceUsd": 0.04
+          }
+        }
+      }
+    },
+    "chargedEventCounts": {
+      "apify-default-dataset-item": 0
+    },
+    "platformUsageBillingModel": "DEVELOPER",
+    "accountedChargedEventCounts": {
+      "apify-default-dataset-item": 0
+    },
+    "generalAccess": "",
+    "buildNumber": "0.0.1335",
+    "containerUrl": "https://pzvdyrzw35qx.runs.apify.net",
+    "usageTotalUsd": 0
+  }
+}

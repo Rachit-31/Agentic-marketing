@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.11",
+    "lastTouchedAt": "2026-04-17T03:07:20.495Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-23T11:35:14.380Z",
+    "lastRunVersion": "2026.3.11",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "anthropic:default": {
+        "provider": "anthropic",
+        "mode": "api_key"
+      },
+      "openai-codex:default": {
+        "provider": "openai-codex",
+        "mode": "oauth"
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "openai-codex/gpt-5.4",
+        "fallbacks": [
+          "openai-codex/gpt-5.4"
+        ]
+      },
+      "workspace": "/home/badman/.openclaw",
+      "heartbeat": {
+        "every": "24h"
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "name": "Jarvis",
+        "workspace": "/home/badman/.openclaw/workspace",
+        "agentDir": "/home/badman/.openclaw/agents/main/agent",
+        "model": "openai-codex/gpt-5.4"
+      },
+      {
+        "id": "caeser",
+        "name": "Caeser",
+        "workspace": "/home/badman/.openclaw/workspace-caeser",
+        "agentDir": "/home/badman/.openclaw/agents/caeser/agent",
+        "model": "openai-codex/gpt-5.4"
+      },
+      {
+        "id": "mark",
+        "name": "Mark",
+        "workspace": "/home/badman/.openclaw/workspace-mark",
+        "agentDir": "/home/badman/.openclaw/agents/mark/agent",
+        "model": "openai-codex/gpt-5.4"
+      },
+      {
+        "id": "bill",
+        "name": "Bill",
+        "workspace": "/home/badman/.openclaw/workspace-bill",
+        "agentDir": "/home/badman/.openclaw/agents/bill/agent",
+        "model": "openai-codex/gpt-5.4"
+      },
+      {
+        "id": "jeff",
+        "name": "Jeff",
+        "workspace": "/home/badman/.openclaw/workspace-jeff",
+        "agentDir": "/home/badman/.openclaw/agents/jeff/agent",
+        "model": "openai-codex/gpt-5.4"
+      },
+      {
+        "id": "tony",
+        "name": "tony",
+        "workspace": "/home/badman/.openclaw/workspace-tony",
+        "agentDir": "/home/badman/.openclaw/agents/tony/agent",
+        "model": "openai-codex/gpt-5.4"
+      },
+      {
+        "id": "luna",
+        "name": "luna",
+        "workspace": "/home/badman/.openclaw/workspace-luna",
+        "agentDir": "/home/badman/.openclaw/agents/luna/agent",
+        "model": "openai-codex/gpt-5.4"
+      }
+    ]
+  },
+  "tools": {
+    "allow": [
+      "sessions_send",
+      "sessions_spawn",
+      "web_search",
+      "web_fetch",
+      "exec",
+      "read",
+      "write"
+    ],
+    "web": {
+      "search": {
+        "enabled": true,
+        "provider": "gemini",
+        "gemini": {
+          "apiKey": ""
+        }
+      }
+    },
+    "agentToAgent": {
+      "enabled": true,
+      "allow": [
+        "main",
+        "caeser",
+        "mark",
+        "bill",
+        "jeff"
+      ]
+    },
+    "fs": {
+      "workspaceOnly": false
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": false,
+      "dmPolicy": "pairing",
+      "botToken": "",
+      "groupPolicy": "open",
+      "streaming": "partial"
+    },
+    "slack": {
+      "enabled": true,
+      "botToken": "",
+      "appToken": ""
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": ""
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "nodes": {
+      "denyCommands": [
+        "camera.snap",
+        "camera.clip",
+        "screen.record",
+        "contacts.add",
+        "calendar.add",
+        "reminders.add",
+        "sms.send"
+      ]
+    }
+  }
+}

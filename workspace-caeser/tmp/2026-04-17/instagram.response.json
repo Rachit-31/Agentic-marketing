@@ -1,0 +1,87 @@
+{
+  "data": {
+    "id": "2JAC1rseMVwbkBzaS",
+    "actId": "shu8hvrXbJbY3Eb9W",
+    "userId": "HphbipALOpoEKCRZX",
+    "startedAt": "2026-04-17T05:15:35.779Z",
+    "finishedAt": "2026-04-17T05:16:27.737Z",
+    "status": "SUCCEEDED",
+    "statusMessage": "Scraper finished",
+    "isStatusMessageTerminal": null,
+    "meta": {
+      "origin": "API",
+      "userAgent": "curl/8.5.0"
+    },
+    "stats": {
+      "inputBodyLen": 461,
+      "migrationCount": 0,
+      "rebootCount": 0,
+      "restartCount": 0,
+      "durationMillis": 51417,
+      "resurrectCount": 0,
+      "runTimeSecs": 51.417,
+      "metamorph": 0,
+      "computeUnits": 0.0142825,
+      "memAvgBytes": 72372431.83963369,
+      "memMaxBytes": 87146496,
+      "memCurrentBytes": 78684160,
+      "cpuAvgUsage": 6.973843809923148,
+      "cpuMaxUsage": 61.103953934740886,
+      "cpuCurrentUsage": 3.6100557275541796,
+      "netRxBytes": 2249334,
+      "netTxBytes": 1255857
+    },
+    "options": {
+      "build": "latest",
+      "timeoutSecs": 604800,
+      "memoryMbytes": 1024,
+      "maxTotalChargeUsd": 2.534878,
+      "maxItems": null,
+      "diskMbytes": 2048
+    },
+    "buildId": "dStegKXZaLQUZhamo",
+    "exitCode": 0,
+    "defaultKeyValueStoreId": "",
+    "defaultDatasetId": "3vwWHY0RVxGvqXmHd",
+    "defaultRequestQueueId": "94liSxcaQuoOWBCCx",
+    "storageIds": {
+      "keyValueStores": "",
+      "datasets": {
+        "default": "3vwWHY0RVxGvqXmHd"
+      },
+      "requestQueues": {
+        "default": "94liSxcaQuoOWBCCx"
+      }
+    },
+    "pricingInfo": {
+      "minimalMaxTotalChargeUsd": 0.0027,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "createdAt": "2026-02-20T12:24:59.754Z",
+      "startedAt": "2026-02-20T12:24:59.754Z",
+      "apifyMarginPercentage": 0.2,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Each result written to the dataset",
+            "isOneTimeEvent": false,
+            "isPrimaryEvent": true,
+            "eventPriceUsd": 0.0027
+          }
+        }
+      }
+    },
+    "chargedEventCounts": {
+      "result": 70
+    },
+    "platformUsageBillingModel": "DEVELOPER",
+    "accountedChargedEventCounts": {
+      "result": 69
+    },
+    "generalAccess": "",
+    "buildNumber": "0.0.588",
+    "containerUrl": "https://fy5tdptxw4df.runs.apify.net",
+    "usageTotalUsd": 0.18630000000000002
+  }
+}

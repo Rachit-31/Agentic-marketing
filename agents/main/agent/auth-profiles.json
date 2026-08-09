@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "profiles": {
+    "openai-codex:default": {
+      "type": "oauth",
+      "provider": "openai-codex",
+      "access": "",
+      "refresh": "",
+      "expires": 1777259240472,
+      "accountId": "2d149612-161a-4140-beb7-0c2332b3d517"
+    },
+    "anthropic:default": {
+      "type": "api_key",
+      "provider": "anthropic",
+      "key": ""
+    }
+  },
+  "lastGood": {
+    "openai-codex": "openai-codex:default"
+  },
+  "usageStats": {
+    "anthropic:default": {
+      "errorCount": 1,
+      "lastUsed": 1775590510219,
+      "failureCounts": {
+        "billing": 1
+      },
+      "lastFailureAt": 1776245681423,
+      "disabledUntil": 1776263681423,
+      "disabledReason": "billing"
+    },
+    "openai-codex:default": {
+      "errorCount": 0,
+      "lastUsed": 1777274292606
+    }
+  }
+}

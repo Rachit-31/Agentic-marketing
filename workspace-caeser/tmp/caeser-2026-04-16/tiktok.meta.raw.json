@@ -1,0 +1,159 @@
+{
+  "data": {
+    "id": "BYyVP6id0L0inhtuf",
+    "actId": "GdWCkxBtKWOsKjdch",
+    "userId": "HphbipALOpoEKCRZX",
+    "startedAt": "2026-04-16T06:53:49.786Z",
+    "finishedAt": "2026-04-16T06:53:56.159Z",
+    "status": "SUCCEEDED",
+    "statusMessage": "Scraped 5/5 search queries",
+    "isStatusMessageTerminal": true,
+    "meta": {
+      "origin": "API",
+      "userAgent": "curl/8.5.0"
+    },
+    "stats": {
+      "inputBodyLen": 645,
+      "migrationCount": 0,
+      "rebootCount": 0,
+      "restartCount": 0,
+      "durationMillis": 6235,
+      "resurrectCount": 0,
+      "runTimeSecs": 6.235,
+      "metamorph": 0,
+      "computeUnits": 0.0069277777777777775,
+      "memAvgBytes": 166960273.9894441,
+      "memMaxBytes": 215834624,
+      "memCurrentBytes": 212893696,
+      "cpuAvgUsage": 9.314640305247803,
+      "cpuMaxUsage": 196.62919324577862,
+      "cpuCurrentUsage": 3.4088102501525324,
+      "netRxBytes": 321195,
+      "netTxBytes": 99426
+    },
+    "options": {
+      "build": "latest",
+      "timeoutSecs": 0,
+      "memoryMbytes": 4096,
+      "maxTotalChargeUsd": 3.147186,
+      "maxItems": null,
+      "diskMbytes": 8192
+    },
+    "buildId": "GqeqplMdT1gkKfZGX",
+    "exitCode": 0,
+    "defaultKeyValueStoreId": "",
+    "defaultDatasetId": "uzvLxMznfFeqnmiXJ",
+    "defaultRequestQueueId": "O8HGcr1RGsCaOATwJ",
+    "storageIds": {
+      "keyValueStores": "",
+      "datasets": {
+        "default": "uzvLxMznfFeqnmiXJ"
+      },
+      "requestQueues": {
+        "default": "O8HGcr1RGsCaOATwJ"
+      }
+    },
+    "pricingInfo": {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": false,
+      "createdAt": "2026-03-24T17:44:39.598Z",
+      "startedAt": "2026-03-24T17:44:39.598Z",
+      "apifyMarginPercentage": 0.2,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "isPrimaryEvent": true,
+            "eventPriceUsd": 0.0037
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.0013
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.0013
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.004
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.0013
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.0013
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.00125
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.0013
+          },
+          "transcription-minute": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.048
+          },
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          }
+        }
+      }
+    },
+    "chargedEventCounts": {
+      "result": 0,
+      "filter-applied": 0,
+      "popularity-filter-applied": 0,
+      "follower-dataset-item": 0,
+      "mobile-filter-sorting-applied": 0,
+      "video-download": 0,
+      "comment-dataset-item": 0,
+      "scrape-as-in-country": 0,
+      "transcription-minute": 0,
+      "actor-start": 1
+    },
+    "platformUsageBillingModel": "DEVELOPER",
+    "accountedChargedEventCounts": {
+      "result": 0,
+      "filter-applied": 0,
+      "popularity-filter-applied": 0,
+      "follower-dataset-item": 0,
+      "mobile-filter-sorting-applied": 0,
+      "video-download": 0,
+      "comment-dataset-item": 0,
+      "scrape-as-in-country": 0,
+      "transcription-minute": 0,
+      "actor-start": 1
+    },
+    "generalAccess": "",
+    "buildNumber": "0.0.513",
+    "containerUrl": "https://agyekx8aeyzd.runs.apify.net",
+    "usageTotalUsd": 0.001
+  }
+}

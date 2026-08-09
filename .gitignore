@@ -1,0 +1,38 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Credentials and authentication
+credentials/
+identity/
+devices/
+telegram/
+higgsfield_cookies.json
+
+# Browser data
+browser-profile/
+
+# Logs
+logs/
+
+# Runtime / temporary data
+delivery-queue/
+memory/
+cron/
+update-check.json
+
+# OpenClaw backups
+openclaw.json.bak
+openclaw.json.bak.*
+*.bak
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
